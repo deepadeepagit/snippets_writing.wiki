@@ -1,6 +1,6 @@
-# FAQ
-# Reviews
-# Reading
-# Writing
-# Values
-# Signature
+FAQ
+Reviews
+Reading
+Writing
+Values
+Signature
