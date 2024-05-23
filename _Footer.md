@@ -1,0 +1,1 @@
+This page has information that may help anyone who wants to know a little bit about being a writer.
