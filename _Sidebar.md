@@ -4,7 +4,7 @@ Reviews
 
 Reading
 
-Writing
+[Go to Writing](https://github.com/deepadeepagit/snippets_writing/wiki/Writing)
 
 Values
 
